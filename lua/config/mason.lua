@@ -7,7 +7,7 @@ local mason_plugins = {
   "markdown-toc",
   "markdownlint-cli2",
   "marksman",
-  "prettier",
+  "biome",
   "rubocop",
   "ruby-lsp",
   "tailwindcss-language-server",
