@@ -1,0 +1,1 @@
+return { "julian/lean.nvim" }
